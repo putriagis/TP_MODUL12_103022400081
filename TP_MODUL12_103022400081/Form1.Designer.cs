@@ -46,7 +46,7 @@
             // 
             // button1
             // 
-            button1.Location = new Point(292, 260);
+            button1.Location = new Point(318, 228);
             button1.Name = "button1";
             button1.Size = new Size(94, 29);
             button1.TabIndex = 1;
@@ -57,7 +57,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(55, 366);
+            label2.Location = new Point(55, 312);
             label2.Name = "label2";
             label2.Size = new Size(49, 20);
             label2.TabIndex = 2;
